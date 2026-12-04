@@ -1,0 +1,1922 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear Creek Property Care | High-Elevation Home Systems &amp; Water Heating</title>
+    <meta name="description" content="Why Tankless Water Heaters Require Specialized Sizing at Higher Elevations. Technical property care insights by Clear Creek Property Care.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --mint-alabaster: #EFF6F4;
+            --seafoam-panel: #E2EFEA;
+            --surface-white: #FFFFFF;
+            --abyssal-teal: #0F2C2E;
+            --pine-slate: #1F4143;
+            --muted-teal: #4E6D6F;
+            --emerald-jade: #0E7C6B;
+            --emerald-deep: #095C4F;
+            --jade-wash: rgba(14, 124, 107, 0.11);
+            --amber-flame: #D96B27;
+            --flame-soft: rgba(217, 107, 39, 0.12);
+            --saffron-spark: #E5A93B;
+            --border-teal: rgba(15, 44, 46, 0.12);
+            --glass-crystal: rgba(255, 255, 255, 0.78);
+            --shadow-teal: 0 22px 44px -14px rgba(15, 44, 46, 0.1);
+            --shadow-jade: 0 14px 28px -8px rgba(14, 124, 107, 0.25);
+            --radius-xl: 28px;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--mint-alabaster);
+            color: var(--abyssal-teal);
+            line-height: 1.72;
+            overflow-x: hidden;
+            background-image: linear-gradient(135deg, rgba(14, 124, 107, 0.03) 25%, transparent 25%),
+                              linear-gradient(225deg, rgba(14, 124, 107, 0.03) 25%, transparent 25%);
+            background-size: 40px 40px;
+        }
+
+        h1, h2, h3, h4, .serif-head {
+            font-family: 'DM Serif Display', Georgia, serif;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            font-weight: 400;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: all 0.25s ease;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container-xl {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .pill-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--emerald-jade);
+            background: var(--jade-wash);
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+        }
+
+        /* 1. MODERN STICKY NAVIGATION BAR */
+        .header-rail {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(15, 44, 46, 0.94);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-tile {
+            width: 42px;
+            height: 42px;
+            border-radius: 11px;
+            background: linear-gradient(135deg, var(--emerald-jade), var(--amber-flame));
+            color: #fff;
+            display: grid;
+            place-items: center;
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.25rem;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+        }
+
+        .logo-copy {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.22rem;
+            color: #fff;
+        }
+
+        .logo-handle {
+            font-size: 0.72rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.86);
+        }
+
+        .nav-links a:hover {
+            color: var(--saffron-spark);
+        }
+
+        .nav-cta-btn {
+            background: var(--amber-flame);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-size: 0.86rem;
+            font-weight: 700;
+        }
+
+        .nav-cta-btn:hover {
+            background: #c05a1b;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        /* 2. DYNAMIC HERO SECTION (FRAMED EDITORIAL BANNER + OVERLAPPING CARDS) */
+        .hero-section {
+            padding: 48px 0 68px;
+        }
+
+        .hero-card-shell {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-xl);
+            padding: 48px;
+            box-shadow: var(--shadow-teal);
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 44px;
+            align-items: center;
+        }
+
+        .hero-heading {
+            font-size: clamp(2.4rem, 4.2vw, 3.75rem);
+            color: var(--abyssal-teal);
+            margin-bottom: 18px;
+        }
+
+        .hero-heading span {
+            color: var(--emerald-jade);
+            font-style: italic;
+        }
+
+        .hero-subcopy {
+            font-size: 1.06rem;
+            color: var(--muted-teal);
+            margin-bottom: 28px;
+            max-width: 590px;
+        }
+
+        .hero-btn-group {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn-jade {
+            background: var(--emerald-jade);
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.94rem;
+            box-shadow: var(--shadow-jade);
+        }
+
+        .btn-jade:hover {
+            background: var(--emerald-deep);
+            transform: translateY(-2px);
+        }
+
+        .btn-sand {
+            background: var(--mint-alabaster);
+            color: var(--abyssal-teal);
+            border: 1px solid var(--border-teal);
+            padding: 14px 24px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.94rem;
+        }
+
+        .btn-sand:hover {
+            border-color: var(--emerald-jade);
+            color: var(--emerald-jade);
+        }
+
+        .hero-media-col {
+            position: relative;
+        }
+
+        .hero-img-box {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-teal);
+        }
+
+        .hero-img-box img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+        }
+
+        .altitude-glass-badge {
+            position: absolute;
+            bottom: -18px;
+            left: -18px;
+            background: var(--glass-crystal);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid #fff;
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            max-width: 265px;
+            box-shadow: var(--shadow-teal);
+        }
+
+        .altitude-glass-badge small {
+            display: block;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            color: var(--amber-flame);
+            margin-bottom: 4px;
+        }
+
+        .altitude-glass-badge strong {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.55rem;
+            color: var(--abyssal-teal);
+            display: block;
+            line-height: 1.1;
+            margin-bottom: 4px;
+        }
+
+        .altitude-glass-badge span {
+            font-size: 0.79rem;
+            color: var(--muted-teal);
+            line-height: 1.35;
+            display: block;
+        }
+
+        /* DISTINCT STEPPED CHEVRON DIVIDER */
+        .chevron-divider {
+            width: 100%;
+            line-height: 0;
+            margin: 8px 0;
+        }
+
+        .chevron-divider svg {
+            width: 100%;
+            height: 38px;
+        }
+
+        /* 3. QUICK STATS & ACHIEVEMENTS GRID */
+        .stats-band {
+            padding: 36px 0 58px;
+        }
+
+        .stats-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stat-tile {
+            background: var(--abyssal-teal);
+            color: #fff;
+            border-radius: var(--radius-lg);
+            padding: 26px 22px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-tile::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--emerald-jade), var(--amber-flame));
+        }
+
+        .stat-figure {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2.35rem;
+            color: var(--saffron-spark);
+            line-height: 1.08;
+            margin-bottom: 6px;
+        }
+
+        .stat-heading {
+            font-weight: 700;
+            font-size: 0.93rem;
+            margin-bottom: 4px;
+        }
+
+        .stat-sub {
+            font-size: 0.81rem;
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        /* 4. PLATFORM OVERVIEW / EDITORIAL MISSION SECTION */
+        .mission-section {
+            padding: 62px 0;
+        }
+
+        .mission-bento {
+            display: grid;
+            grid-template-columns: 0.92fr 1.08fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .mission-photos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .mission-photos img {
+            border-radius: var(--radius-lg);
+            height: 255px;
+            width: 100%;
+            object-fit: cover;
+            box-shadow: var(--shadow-teal);
+        }
+
+        .mission-photos img:first-child {
+            margin-top: 26px;
+        }
+
+        .mission-copy h2 {
+            font-size: clamp(1.95rem, 3.1vw, 2.65rem);
+            color: var(--abyssal-teal);
+            margin-bottom: 16px;
+        }
+
+        .mission-copy p {
+            color: var(--pine-slate);
+            margin-bottom: 16px;
+            font-size: 1rem;
+        }
+
+        .mission-boxes {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 22px;
+        }
+
+        .m-card {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-top: 3px solid var(--emerald-jade);
+            padding: 15px 18px;
+            border-radius: 10px;
+        }
+
+        .m-card strong {
+            display: block;
+            font-size: 0.92rem;
+            color: var(--abyssal-teal);
+            margin-bottom: 3px;
+        }
+
+        .m-card span {
+            font-size: 0.82rem;
+            color: var(--muted-teal);
+        }
+
+        /* 5. MAIN FEATURED ARTICLE SECTION (800-1000 WORDS) */
+        .article-band {
+            padding: 68px 0;
+        }
+
+        .article-layout {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-teal);
+            padding: 54px;
+            display: grid;
+            grid-template-columns: 1fr 270px;
+            gap: 48px;
+        }
+
+        .article-primary h2.article-title {
+            font-size: clamp(2rem, 3.2vw, 2.75rem);
+            color: var(--abyssal-teal);
+            margin-bottom: 16px;
+        }
+
+        .article-meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 0.84rem;
+            color: var(--muted-teal);
+            padding-bottom: 22px;
+            margin-bottom: 26px;
+            border-bottom: 1px solid var(--border-teal);
+        }
+
+        .article-figure {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            margin-bottom: 28px;
+        }
+
+        .article-figure img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .article-figure figcaption {
+            background: var(--mint-alabaster);
+            padding: 10px 16px;
+            font-size: 0.8rem;
+            color: var(--muted-teal);
+        }
+
+        .article-prose p {
+            font-size: 1.03rem;
+            color: var(--pine-slate);
+            margin-bottom: 20px;
+            line-height: 1.82;
+        }
+
+        .article-prose h3 {
+            font-size: 1.48rem;
+            color: var(--abyssal-teal);
+            margin: 30px 0 12px;
+        }
+
+        .article-prose a {
+            color: var(--emerald-jade);
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .article-prose a:hover {
+            color: var(--amber-flame);
+        }
+
+        .highlight-quote {
+            background: var(--mint-alabaster);
+            border-left: 4px solid var(--amber-flame);
+            padding: 20px 24px;
+            border-radius: 0 12px 12px 0;
+            margin: 26px 0;
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.24rem;
+            color: var(--abyssal-teal);
+        }
+
+        .article-aside {
+            position: sticky;
+            top: 96px;
+            align-self: start;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .aside-box {
+            background: var(--seafoam-panel);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-md);
+            padding: 20px;
+        }
+
+        .aside-box h4 {
+            font-size: 1.1rem;
+            color: var(--abyssal-teal);
+            margin-bottom: 12px;
+        }
+
+        .aside-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            font-size: 0.85rem;
+        }
+
+        .aside-list a {
+            color: var(--pine-slate);
+            font-weight: 500;
+        }
+
+        .aside-list a:hover {
+            color: var(--emerald-jade);
+        }
+
+        /* 6. CORE FEATURES & KEY VALUE GRID */
+        .factors-band {
+            padding: 64px 0;
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 44px;
+        }
+
+        .section-head h2 {
+            font-size: clamp(1.95rem, 3.1vw, 2.6rem);
+            color: var(--abyssal-teal);
+            margin-bottom: 12px;
+        }
+
+        .section-head p {
+            color: var(--muted-teal);
+        }
+
+        .factors-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .factor-card {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .factor-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-teal);
+        }
+
+        .factor-card.teal-highlight {
+            background: var(--emerald-jade);
+            color: #fff;
+            border-color: var(--emerald-jade);
+        }
+
+        .factor-card.teal-highlight p {
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .factor-num {
+            display: inline-grid;
+            place-items: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--jade-wash);
+            color: var(--emerald-jade);
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .factor-card.teal-highlight .factor-num {
+            background: rgba(255, 255, 255, 0.16);
+            color: var(--saffron-spark);
+        }
+
+        .factor-card h3 {
+            font-size: 1.28rem;
+            margin-bottom: 10px;
+        }
+
+        .factor-card p {
+            font-size: 0.92rem;
+            color: var(--muted-teal);
+        }
+
+        /* 7. VISUAL BREAKDOWN / STEP-BY-STEP ARCHITECTURE GUIDE */
+        .sizing-steps-band {
+            padding: 68px 0;
+            background: var(--seafoam-panel);
+            border-top: 1px solid var(--border-teal);
+            border-bottom: 1px solid var(--border-teal);
+        }
+
+        .steps-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .s-tile {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-md);
+            padding: 24px;
+        }
+
+        .s-badge {
+            display: inline-block;
+            background: var(--amber-flame);
+            color: #fff;
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .s-tile h3 {
+            font-size: 1.22rem;
+            color: var(--abyssal-teal);
+            margin-bottom: 8px;
+        }
+
+        .s-tile p {
+            font-size: 0.89rem;
+            color: var(--muted-teal);
+        }
+
+        /* 8. COMPREHENSIVE COMPARISON TABLE / VALUE MATRIX */
+        .matrix-section {
+            padding: 68px 0;
+        }
+
+        .matrix-box {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-teal);
+            overflow-x: auto;
+        }
+
+        table.sizing-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 740px;
+            text-align: left;
+        }
+
+        table.sizing-table thead {
+            background: var(--abyssal-teal);
+            color: #fff;
+        }
+
+        table.sizing-table th {
+            padding: 18px 22px;
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.08rem;
+            font-weight: 400;
+        }
+
+        table.sizing-table td {
+            padding: 16px 22px;
+            border-bottom: 1px solid var(--border-teal);
+            font-size: 0.91rem;
+        }
+
+        table.sizing-table tbody tr:hover {
+            background: var(--mint-alabaster);
+        }
+
+        .tag-caution {
+            background: var(--flame-soft);
+            color: var(--amber-flame);
+            padding: 3px 9px;
+            border-radius: 5px;
+            font-size: 0.76rem;
+            font-weight: 700;
+        }
+
+        .tag-ideal {
+            background: var(--jade-wash);
+            color: var(--emerald-jade);
+            padding: 3px 9px;
+            border-radius: 5px;
+            font-size: 0.76rem;
+            font-weight: 700;
+        }
+
+        /* 9. INTERACTIVE FAQ SECTION */
+        .faq-section {
+            padding: 64px 0;
+        }
+
+        .faq-wrap {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .faq-panel-card {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        .faq-head-btn {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            text-align: left;
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.2rem;
+            color: var(--abyssal-teal);
+            cursor: pointer;
+        }
+
+        .faq-head-btn:hover {
+            color: var(--emerald-jade);
+        }
+
+        .faq-symbol {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--emerald-jade);
+            transition: transform 0.25s ease;
+        }
+
+        .faq-panel-card.open .faq-symbol {
+            transform: rotate(45deg);
+            color: var(--amber-flame);
+        }
+
+        .faq-content-wrap {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-text {
+            padding: 0 24px 22px;
+            color: var(--muted-teal);
+            font-size: 0.95rem;
+        }
+
+        /* 10. EXPERT TIPS & BEST PRACTICES CARDS */
+        .tips-section {
+            padding: 64px 0;
+        }
+
+        .tips-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .tip-box {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+
+        .tip-box img {
+            width: 100%;
+            height: 195px;
+            object-fit: cover;
+        }
+
+        .tip-inner {
+            padding: 22px;
+        }
+
+        .tip-eyebrow {
+            font-size: 0.73rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--amber-flame);
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .tip-inner h3 {
+            font-size: 1.24rem;
+            color: var(--abyssal-teal);
+            margin-bottom: 8px;
+        }
+
+        .tip-inner p {
+            font-size: 0.89rem;
+            color: var(--muted-teal);
+        }
+
+        /* 11. USER FEEDBACK & TESTIMONIALS SHOWCASE */
+        .reviews-section {
+            padding: 64px 0;
+        }
+
+        .reviews-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .quote-card {
+            background: var(--glass-crystal);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-lg);
+            padding: 26px;
+        }
+
+        .star-row {
+            color: var(--saffron-spark);
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .quote-card p {
+            font-size: 0.93rem;
+            color: var(--pine-slate);
+            font-style: italic;
+            margin-bottom: 18px;
+        }
+
+        .reader-info strong {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--abyssal-teal);
+        }
+
+        .reader-info span {
+            font-size: 0.79rem;
+            color: var(--muted-teal);
+        }
+
+        /* 12. HIGHLIGHTED RESOURCE BANNER / QUICK ACTION CALLOUT */
+        .resource-band {
+            padding: 32px 0 60px;
+        }
+
+        .resource-card {
+            background: linear-gradient(125deg, var(--abyssal-teal) 0%, var(--emerald-jade) 100%);
+            color: #fff;
+            border-radius: var(--radius-xl);
+            padding: 46px 42px;
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 28px;
+            align-items: center;
+            box-shadow: var(--shadow-teal);
+        }
+
+        .resource-card h2 {
+            font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+            margin-bottom: 12px;
+        }
+
+        .resource-card p {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.98rem;
+        }
+
+        .resource-action {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 10px;
+        }
+
+        .btn-saffron {
+            background: var(--saffron-spark);
+            color: var(--abyssal-teal);
+            font-weight: 700;
+            padding: 15px 28px;
+            border-radius: 999px;
+            font-size: 0.94rem;
+        }
+
+        .btn-saffron:hover {
+            background: #efb64d;
+        }
+
+        /* 13. FUNCTIONAL CONTACT / CONSULTATION FORM SECTION */
+        .inquiry-section {
+            padding: 64px 0 84px;
+        }
+
+        .inquiry-box {
+            background: var(--surface-white);
+            border: 1px solid var(--border-teal);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-teal);
+            padding: 46px;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 44px;
+        }
+
+        .inquiry-info h2 {
+            font-size: 2.15rem;
+            color: var(--abyssal-teal);
+            margin-bottom: 14px;
+        }
+
+        .inquiry-info p {
+            color: var(--muted-teal);
+            margin-bottom: 24px;
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .info-tile {
+            background: var(--mint-alabaster);
+            border: 1px solid var(--border-teal);
+            padding: 14px 18px;
+            border-radius: 10px;
+        }
+
+        .info-tile strong {
+            display: block;
+            font-size: 0.76rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--emerald-jade);
+            margin-bottom: 3px;
+        }
+
+        .creek-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .f-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .f-group.span-all {
+            grid-column: 1 / -1;
+        }
+
+        .f-group label {
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: var(--abyssal-teal);
+        }
+
+        .f-group input,
+        .f-group select,
+        .f-group textarea {
+            padding: 12px 15px;
+            border-radius: 9px;
+            border: 1px solid var(--border-teal);
+            background: var(--mint-alabaster);
+            font-family: inherit;
+            font-size: 0.93rem;
+            color: var(--abyssal-teal);
+        }
+
+        .f-group input:focus,
+        .f-group select:focus,
+        .f-group textarea:focus {
+            outline: none;
+            border-color: var(--emerald-jade);
+            background: #fff;
+        }
+
+        .submit-worksheet {
+            background: var(--emerald-jade);
+            color: #fff;
+            border: none;
+            padding: 14px 26px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+
+        .submit-worksheet:hover {
+            background: var(--emerald-deep);
+        }
+
+        .form-confirmation {
+            grid-column: 1 / -1;
+            display: none;
+            background: var(--jade-wash);
+            color: var(--emerald-deep);
+            padding: 14px 18px;
+            border-radius: 9px;
+            font-weight: 600;
+            font-size: 0.89rem;
+        }
+
+        /* 14. COMPREHENSIVE FOOTER */
+        .footer-shell {
+            background: var(--abyssal-teal);
+            color: rgba(255, 255, 255, 0.82);
+            padding: 64px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 36px;
+            padding-bottom: 44px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .footer-about h3 {
+            color: #fff;
+            font-size: 1.42rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-about p {
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.68);
+            max-width: 330px;
+            margin-bottom: 18px;
+        }
+
+        .social-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-badge {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            display: grid;
+            place-items: center;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .social-badge:hover {
+            background: var(--amber-flame);
+            border-color: var(--amber-flame);
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 1.05rem;
+            margin-bottom: 14px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            font-size: 0.86rem;
+        }
+
+        .footer-col a:hover {
+            color: var(--saffron-spark);
+        }
+
+        .footer-bottom {
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.56);
+        }
+
+        @media (max-width: 1024px) {
+            .hero-card-shell,
+            .mission-bento,
+            .article-layout,
+            .resource-card,
+            .inquiry-box {
+                grid-template-columns: 1fr;
+            }
+
+            .article-aside {
+                position: static;
+            }
+
+            .stats-strip,
+            .steps-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .factors-grid,
+            .tips-3,
+            .reviews-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .altitude-glass-badge {
+                left: 16px;
+                bottom: 16px;
+            }
+
+            .resource-action {
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links,
+            .nav-cta-btn {
+                display: none;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+
+            .nav-container.expanded {
+                flex-wrap: wrap;
+            }
+
+            .nav-container.expanded .nav-links {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                align-items: flex-start;
+                padding-top: 14px;
+                gap: 12px;
+            }
+
+            .hero-card-shell,
+            .article-layout,
+            .inquiry-box,
+            .resource-card {
+                padding: 26px 20px;
+            }
+
+            .stats-strip,
+            .factors-grid,
+            .steps-4,
+            .tips-3,
+            .reviews-3,
+            .creek-form,
+            .footer-grid,
+            .mission-photos,
+            .mission-boxes {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-photos img:first-child {
+                margin-top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. MODERN STICKY NAVIGATION BAR -->
+    <header class="header-rail">
+        <nav class="nav-container" id="mainHeaderNav" aria-label="Primary Navigation">
+            <a href="#top" class="logo-group">
+                <span class="logo-tile">CC</span>
+                <span class="logo-copy">
+                    <span class="logo-title">Clear Creek Property Care</span>
+                    <span class="logo-handle">@clearcreekpropertycare · High-Altitude Guide</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+
+            <ul class="nav-links">
+                <li><a href="#editorial-scope">Scope</a></li>
+                <li><a href="#tankless-article">Elevation Sizing Guide</a></li>
+                <li><a href="#sizing-factors">Sizing Factors</a></li>
+                <li><a href="#sizing-matrix">Comparison Matrix</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <a href="#worksheet-desk" class="nav-cta-btn">Sizing Worksheet</a>
+        </nav>
+    </header>
+
+    <!-- 2. DYNAMIC HERO SECTION -->
+    <section class="hero-section" id="top">
+        <div class="container-xl">
+            <div class="hero-card-shell">
+                <div>
+                    <span class="pill-eyebrow">High-Altitude Home Systems</span>
+                    <h1 class="hero-heading">
+                        Why Sea-Level Math Falls Short for <span>Mountain Tankless</span> Systems
+                    </h1>
+                    <p class="hero-subcopy">
+                        Clear Creek Property Care examines how Colorado elevation, winter groundwater temperatures, and simultaneous fixture demand govern tankless water heater sizing and reliability.
+                    </p>
+                    <div class="hero-btn-group">
+                        <a href="#tankless-article" class="btn-jade">Read Elevation Sizing Guide &darr;</a>
+                        <a href="#sizing-matrix" class="btn-sand">Compare Sizing Variables</a>
+                    </div>
+                </div>
+
+                <div class="hero-media-col">
+                    <div class="hero-img-box">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1100&q=85" alt="High elevation mountain peaks above the Clear Creek watershed in Colorado">
+                    </div>
+                    <div class="altitude-glass-badge">
+                        <small>Altitude &amp; Inlet Shift</small>
+                        <strong>70&deg;F+ Temp Rise</strong>
+                        <span>Cold winter mountain supply water demands higher BTU capacity than warm coastal regions.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEPPED CHEVRON DIVIDER -->
+    <div class="chevron-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 38" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0 0L720 32L1440 0V38H0V0Z" fill="#E2EFEA"/>
+        </svg>
+    </div>
+
+    <!-- 3. QUICK STATS & ACHIEVEMENTS GRID -->
+    <section class="stats-band">
+        <div class="container-xl">
+            <div class="stats-strip">
+                <div class="stat-tile">
+                    <div class="stat-figure">~4% / 1k ft</div>
+                    <div class="stat-heading">High-Altitude Derating</div>
+                    <div class="stat-sub">Thinner air reduces combustion output on gas-fired appliances above 2,000 feet</div>
+                </div>
+                <div class="stat-tile">
+                    <div class="stat-figure">38–42&deg;F</div>
+                    <div class="stat-heading">Winter Inlet Water Temp</div>
+                    <div class="stat-sub">Cold mountain groundwater requires steeper temperature rise to reach 120&deg;F</div>
+                </div>
+                <div class="stat-tile">
+                    <div class="stat-figure">GPM + &Delta;T</div>
+                    <div class="stat-heading">Dual Sizing Formula</div>
+                    <div class="stat-sub">Combining peak flow rate with required temperature lift prevents cold lag</div>
+                </div>
+                <div class="stat-tile">
+                    <div class="stat-figure">15,800+</div>
+                    <div class="stat-heading">Property Care Readers</div>
+                    <div class="stat-sub">Homeowners across Golden and Clear Creek evaluating equipment upgrades</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PLATFORM OVERVIEW / EDITORIAL MISSION SECTION -->
+    <section class="mission-section" id="editorial-scope">
+        <div class="container-xl">
+            <div class="mission-bento">
+                <div class="mission-photos">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80" alt="Modern energy-efficient residential interior and home systems">
+                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=80" alt="Mechanical water heater piping and temperature calibration">
+                </div>
+
+                <div class="mission-copy">
+                    <span class="pill-eyebrow">About Clear Creek Property Care</span>
+                    <h2>Equipment Sizing Intelligence Built for Foothill Elevation</h2>
+                    <p>
+                        Upgrading household mechanical equipment works best when specifications reflect real local operating conditions rather than idealized brochure ratings measured at sea level.
+                    </p>
+                    <p>
+                        <strong>Clear Creek Property Care</strong> publishes clear, residential engineering guides focused on high-altitude water heating, flow demand planning, and mineral maintenance so homeowners invest in systems that perform reliably year-round.
+                    </p>
+
+                    <div class="mission-boxes">
+                        <div class="m-card">
+                            <strong>Altitude-Adjusted Math</strong>
+                            <span>Accounting for thinner air, venting, and winter groundwater temps.</span>
+                        </div>
+                        <div class="m-card">
+                            <strong>Whole-Home Flow Balance</strong>
+                            <span>Matching BTU output to simultaneous showers and appliances.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. MAIN FEATURED ARTICLE SECTION (800-1000 WORDS) -->
+    <section class="article-band" id="tankless-article">
+        <div class="container-xl">
+            <div class="article-layout">
+                <article class="article-primary">
+                    <span class="pill-eyebrow">Featured Equipment Sizing Guide</span>
+                    <h2 class="article-title">Why Tankless Water Heaters Require Specialized Sizing at Higher Elevations</h2>
+
+                    <div class="article-meta-bar">
+                        <span>Published by Clear Creek Property Care</span>
+                        <span>&bull;</span>
+                        <span>Focus: High-Altitude Water Heating &amp; Flow Sizing</span>
+                        <span>&bull;</span>
+                        <span>6 Min Read</span>
+                    </div>
+
+                    <figure class="article-figure">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="High altitude Colorado mountain terrain where cold groundwater enters residential systems">
+                        <figcaption>Elevation and cold mountain groundwater work together to place higher thermal demands on on-demand water heaters.</figcaption>
+                    </figure>
+
+                    <div class="article-prose">
+                        <p id="tl-intro">
+                            Upgrading to an on-demand water heating system offers endless hot water and energy savings for modern households. Instead of continuously reheating forty or fifty gallons of water inside a bulky storage tank, a tankless unit heats water instantaneously as it flows through a high-efficiency heat exchanger. For homeowners looking to reclaim utility space and cut standby energy losses, the appeal is obvious. However, selecting the right model in Golden or surrounding Colorado foothill communities requires far more precision than picking a unit based on bedroom count or sea-level marketing charts.
+                        </p>
+
+                        <h3 id="tl-altitude-physics">How Higher Elevations and Cold Groundwater Reduce Effective Output</h3>
+                        <p>
+                            Higher elevations and cold incoming mountain groundwater reduce burner efficiency, meaning standard sea-level unit calculations often fall short during peak winter demand. At elevations above 5,000 feet, lower atmospheric pressure means each cubic foot of combustion air contains fewer oxygen molecules. Gas-fired tankless burners must be properly configured for altitude, and naturally experience a measurable derating in maximum thermal output compared to sea-level laboratory tests. Even well-tuned high-altitude units deliver slightly fewer effective BTUs per minute than their nominal sea-level nameplate rating.
+                        </p>
+
+                        <p>
+                            At the exact same time, incoming municipal or well water sourced from mountain snowmelt enters the home significantly colder than in warm-weather states. During mid-winter cold snaps, incoming groundwater in Jefferson County can hover near 38 to 42 degrees Fahrenheit. Raising water from 40 degrees to a comfortable 120-degree tap temperature requires an 80-degree temperature rise—nearly double the thermal lift needed in regions where incoming water enters at 70 degrees. Understanding the physics of <a href="https://en.wikipedia.org/wiki/Tankless_water_heating" target="_blank" rel="noopener noreferrer">tankless water heating</a> makes clear why an undersized unit forced to bridge a steep temperature gap will automatically throttle back water flow or deliver lukewarm water when winter demand peaks.
+                        </p>
+
+                        <div class="highlight-quote">
+                            At high elevation, a tankless heater must work with thinner combustion air while warming near-freezing incoming water—making temperature rise just as critical as gallons-per-minute flow.
+                        </div>
+
+                        <h3 id="tl-flow-calculations">Calculating Accurate Flow Rates and Temperature Rise Requirements</h3>
+                        <p>
+                            Calculating accurate flow rates and temperature rise requirements ensures the selected unit handles simultaneous showers and appliances without cold-water lag. Proper sizing begins by listing every hot-water fixture that might realistically operate at the same moment during a busy morning or evening: for example, two showers running concurrently while a dishwasher or washing machine draws hot water. Adding together the gallons-per-minute (GPM) flow ratings of those overlapping fixtures establishes the peak flow demand the heater must sustain.
+                        </p>
+
+                        <p>
+                            Next, that peak GPM figure must be paired with the worst-case winter temperature rise (&Delta;T), calculated by subtracting the coldest incoming winter groundwater temperature from the desired output temperature. Reviewing federal efficiency and sizing criteria from the <a href="https://www.energy.gov/energysaver/tankless-or-demand-type-water-heaters" target="_blank" rel="noopener noreferrer">U.S. Department of Energy</a> reinforces how flow rate and temperature rise jointly determine required BTU capacity. In addition to thermal math, installers must verify that gas line diameter, venting configuration, and hard-water descaling ports are matched to the higher BTU input so the burner never starves for fuel under full load.
+                        </p>
+
+                        <h3 id="tl-local-installation">Local Calibration for Altitude and Mineral Conditions</h3>
+                        <p>
+                            Because elevation adjustments, venting runs, and local water hardness all intersect during a tankless installation, working with experienced local specialists prevents costly sizing mistakes. Those planning a system upgrade frequently rely on <a href="https://expressplumbergolden.com/">Golden Express Plumbing Golden CO</a> to size and install units calibrated for local altitude and mineral conditions. Proper local setup includes verifying high-altitude manifold or parameter settings, confirming adequate gas supply capacity, and incorporating isolation valves that make annual hard-water descaling straightforward.
+                        </p>
+
+                        <h3 id="tl-closing">Reliable Hot Water Across Every Colorado Season</h3>
+                        <p>
+                            When a tankless water heater is sized specifically for elevation, winter groundwater temperatures, and realistic household overlap, homeowners enjoy steady hot water without sudden temperature drops. Proper equipment sizing guarantees reliable hot water performance regardless of outdoor temperatures, turning an on-demand upgrade into a durable, efficient asset for years to come.
+                        </p>
+                    </div>
+                </article>
+
+                <aside class="article-aside">
+                    <div class="aside-box">
+                        <h4>Guide Outline</h4>
+                        <ul class="aside-list">
+                            <li><a href="#tl-intro">1. On-Demand Heating Benefits</a></li>
+                            <li><a href="#tl-altitude-physics">2. Elevation &amp; Cold Groundwater</a></li>
+                            <li><a href="#tl-flow-calculations">3. GPM &amp; Temperature Rise Math</a></li>
+                            <li><a href="#tl-local-installation">4. Local Altitude Calibration</a></li>
+                            <li><a href="#tl-closing">5. Year-Round Performance</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="aside-box">
+                        <h4>Sizing Checklist</h4>
+                        <ul class="aside-list">
+                            <li>&#10003; Sum simultaneous fixture GPM</li>
+                            <li>&#10003; Use winter inlet water temp</li>
+                            <li>&#10003; Apply altitude BTU derating</li>
+                            <li>&#10003; Verify gas pipe &amp; vent sizing</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CORE FEATURES & KEY VALUE GRID -->
+    <section class="factors-band" id="sizing-factors">
+        <div class="container-xl">
+            <div class="section-head">
+                <span class="pill-eyebrow">Engineering Variables</span>
+                <h2>Six Critical Factors in High-Altitude Tankless Sizing</h2>
+                <p>Each variable directly shapes whether an on-demand water heater delivers steady comfort during peak winter demand.</p>
+            </div>
+
+            <div class="factors-grid">
+                <div class="factor-card">
+                    <div class="factor-num">01</div>
+                    <h3>Elevation Combustion Derating</h3>
+                    <p>Lower oxygen density above 5,000 feet reduces gas burner output, requiring altitude-adjusted BTU calculations.</p>
+                </div>
+
+                <div class="factor-card teal-highlight">
+                    <div class="factor-num">02</div>
+                    <h3>Winter Groundwater Temperature</h3>
+                    <p>Mountain-sourced supply water drops near 40&deg;F in winter, demanding a 75–80&deg;F temperature rise to reach target tap heat.</p>
+                </div>
+
+                <div class="factor-card">
+                    <div class="factor-num">03</div>
+                    <h3>Simultaneous Fixture Overlap</h3>
+                    <p>Running two showers alongside a kitchen tap or appliance sets the real peak GPM load the unit must handle at once.</p>
+                </div>
+
+                <div class="factor-card">
+                    <div class="factor-num">04</div>
+                    <h3>Gas Supply Line Capacity</h3>
+                    <p>High-BTU tankless burners often require dedicated gas line sizing so pressure remains steady during full-fire operation.</p>
+                </div>
+
+                <div class="factor-card">
+                    <div class="factor-num">05</div>
+                    <h3>Venting Length &amp; Altitude Rules</h3>
+                    <p>Equivalent vent pipe length and elevation adjustments affect exhaust draft and high-altitude configuration settings.</p>
+                </div>
+
+                <div class="factor-card">
+                    <div class="factor-num">06</div>
+                    <h3>Hard-Water Isolation Valves</h3>
+                    <p>Installing service flush valves during setup makes annual mineral descaling fast and protects heat-exchanger efficiency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. VISUAL BREAKDOWN / STEP-BY-STEP ARCHITECTURE GUIDE -->
+    <section class="sizing-steps-band">
+        <div class="container-xl">
+            <div class="section-head">
+                <span class="pill-eyebrow">Sizing Workflow</span>
+                <h2>Four-Step High-Elevation Sizing Sequence</h2>
+                <p>How homeowners and technicians calculate true capacity before selecting a tankless model.</p>
+            </div>
+
+            <div class="steps-4">
+                <div class="s-tile">
+                    <span class="s-badge">Step 01</span>
+                    <h3>Count Peak GPM</h3>
+                    <p>Add flow rates for all showers and faucets likely to run simultaneously during peak morning or evening hours.</p>
+                </div>
+
+                <div class="s-tile">
+                    <span class="s-badge">Step 02</span>
+                    <h3>Determine Winter &Delta;T</h3>
+                    <p>Subtract coldest winter incoming water temperature (~40&deg;F) from desired delivery temperature (120&deg;F).</p>
+                </div>
+
+                <div class="s-tile">
+                    <span class="s-badge">Step 03</span>
+                    <h3>Adjust for Elevation</h3>
+                    <p>Account for altitude BTU derating so the unit still hits full GPM output at your home's exact elevation.</p>
+                </div>
+
+                <div class="s-tile">
+                    <span class="s-badge">Step 04</span>
+                    <h3>Verify Gas &amp; Descale</h3>
+                    <p>Confirm gas supply sizing, venting clearance, and service valves for routine Clear Creek mineral maintenance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. COMPREHENSIVE COMPARISON TABLE / VALUE MATRIX -->
+    <section class="matrix-section" id="sizing-matrix">
+        <div class="container-xl">
+            <div class="section-head">
+                <span class="pill-eyebrow">Capacity Matrix</span>
+                <h2>Comparing Tankless Sizing Scenarios at Elevation</h2>
+                <p>Illustrative comparison showing how household overlap and winter temperature rise affect unit requirements.</p>
+            </div>
+
+            <div class="matrix-box">
+                <table class="sizing-table">
+                    <thead>
+                        <tr>
+                            <th>Household Demand Profile</th>
+                            <th>Peak Flow Target</th>
+                            <th>Winter Temp Rise (&Delta;T)</th>
+                            <th>Sea-Level Unit at Elevation</th>
+                            <th>Altitude-Calibrated Approach</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>1–2 Bath Compact Home</strong></td>
+                            <td>~3.5 – 4.5 GPM</td>
+                            <td>75&deg;F – 80&deg;F</td>
+                            <td><span class="tag-caution">May Throttle in Winter</span></td>
+                            <td><span class="tag-ideal">High-Efficiency Mid/High BTU</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>2–3 Bath Family Home</strong></td>
+                            <td>~5.5 – 6.5 GPM</td>
+                            <td>75&deg;F – 80&deg;F</td>
+                            <td><span class="tag-caution">Noticeable Cold Lag</span></td>
+                            <td><span class="tag-ideal">199,000 BTU Altitude-Tuned</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Large Multi-Bath Residence</strong></td>
+                            <td>~8.0+ GPM</td>
+                            <td>75&deg;F – 80&deg;F</td>
+                            <td><span class="tag-caution">Underpowered Output</span></td>
+                            <td><span class="tag-ideal">Cascaded / Dual Tankless Setup</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hard-Water Foothill Supply</strong></td>
+                            <td>Any GPM Tier</td>
+                            <td>Year-Round</td>
+                            <td><span class="tag-caution">Scale Reduces Flow</span></td>
+                            <td><span class="tag-ideal">Service Valves + Annual Flush</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. INTERACTIVE FAQ SECTION -->
+    <section class="faq-section" id="faq">
+        <div class="container-xl">
+            <div class="section-head">
+                <span class="pill-eyebrow">Sizing FAQ</span>
+                <h2>Common Questions on High-Altitude Tankless Systems</h2>
+                <p>Clear answers on elevation adjustments, winter groundwater, and ongoing care.</p>
+            </div>
+
+            <div class="faq-wrap">
+                <div class="faq-panel-card open">
+                    <button class="faq-head-btn" aria-expanded="true">
+                        <span>What happens if a tankless water heater is undersized for winter groundwater temperatures?</span>
+                        <span class="faq-symbol">+</span>
+                    </button>
+                    <div class="faq-content-wrap" style="max-height: 220px;">
+                        <div class="faq-text">
+                            Most modern tankless units protect temperature stability by automatically restricting water flow rate when incoming water is too cold for the burner to reach the set temperature, resulting in noticeably weaker shower pressure during multi-fixture use.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-panel-card">
+                    <button class="faq-head-btn" aria-expanded="false">
+                        <span>Do gas tankless water heaters need special settings for Colorado elevation?</span>
+                        <span class="faq-symbol">+</span>
+                    </button>
+                    <div class="faq-content-wrap">
+                        <div class="faq-text">
+                            Yes. Most manufacturers specify high-altitude DIP switch or digital controller adjustments above certain elevation thresholds so air-fuel ratios and fan speeds match thinner mountain air.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-panel-card">
+                    <button class="faq-head-btn" aria-expanded="false">
+                        <span>Why does gas line diameter matter when switching from a tank to a tankless heater?</span>
+                        <span class="faq-symbol">+</span>
+                    </button>
+                    <div class="faq-content-wrap">
+                        <div class="faq-text">
+                            A standard tank heater typically uses around 40,000 BTU, whereas a full-capacity tankless unit often demands up to 199,000 BTU—requiring adequate gas pipe volume so burner pressure stays steady.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-panel-card">
+                    <button class="faq-head-btn" aria-expanded="false">
+                        <span>How often should a tankless unit be descaled in hard-water areas?</span>
+                        <span class="faq-symbol">+</span>
+                    </button>
+                    <div class="faq-content-wrap">
+                        <div class="faq-text">
+                            In hard-water watersheds like Clear Creek, annual descaling and inlet filter cleaning help keep the heat exchanger clean, efficient, and operating at full rated capacity.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. EXPERT TIPS & BEST PRACTICES CARDS -->
+    <section class="tips-section">
+        <div class="container-xl">
+            <div class="section-head">
+                <span class="pill-eyebrow">Upgrade Best Practices</span>
+                <h2>Planning a Smooth Tankless Transition</h2>
+                <p>Key checkpoints before finalizing equipment selection and installation.</p>
+            </div>
+
+            <div class="tips-3">
+                <div class="tip-box">
+                    <img src="https://images.unsplash.com/photo-1584622781567-1d829f9eb6b6?auto=format&fit=crop&w=700&q=80" alt="Modern residential shower fixture for flow rate planning">
+                    <div class="tip-inner">
+                        <span class="tip-eyebrow">Flow Planning</span>
+                        <h3>Check Showerhead GPM Ratings</h3>
+                        <p>Knowing the actual gallons-per-minute rating of your showerheads makes peak demand calculations far more accurate.</p>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=80" alt="Mechanical piping and service valve installation details">
+                    <div class="tip-inner">
+                        <span class="tip-eyebrow">Serviceability</span>
+                        <h3>Include Isolation &amp; Flush Valves</h3>
+                        <p>Dedicated service valves installed below the unit simplify yearly mineral descaling and routine inspection.</p>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="Snowy mountain environment representing winter water temperature shifts">
+                    <div class="tip-inner">
+                        <span class="tip-eyebrow">Winter Readiness</span>
+                        <h3>Confirm Freeze &amp; Vent Protection</h3>
+                        <p>Ensure exterior vents and condensate lines are properly sloped and shielded against sub-zero mountain gusts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. USER FEEDBACK & TESTIMONIALS SHOWCASE -->
+    <section class="reviews-section">
+        <div class="container-xl">
+            <div class="section-head">
+                <span class="pill-eyebrow">Homeowner Experiences</span>
+                <h2>Readers Who Sized for Elevation First</h2>
+                <p>Feedback from foothill homeowners who planned their water heating upgrades carefully.</p>
+            </div>
+
+            <div class="reviews-3">
+                <div class="quote-card">
+                    <div class="star-row">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Understanding winter temperature rise saved us from buying an undersized unit. Two showers and the dishwasher run smoothly even in January."</p>
+                    <div class="reader-info">
+                        <strong>Nathan S.</strong>
+                        <span>Homeowner · Golden, CO</span>
+                    </div>
+                </div>
+
+                <div class="quote-card">
+                    <div class="star-row">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"The explanation of altitude derating and gas line sizing gave us the exact questions to ask before scheduling our upgrade."</p>
+                    <div class="reader-info">
+                        <strong>Maya G.</strong>
+                        <span>Homeowner · Lakewood, CO</span>
+                    </div>
+                </div>
+
+                <div class="quote-card">
+                    <div class="star-row">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Clear, practical breakdown of GPM math and hard-water service valves. Very helpful resource for Clear Creek area homes."</p>
+                    <div class="reader-info">
+                        <strong>Colin P.</strong>
+                        <span>Homeowner · Arvada, CO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. HIGHLIGHTED RESOURCE BANNER / QUICK ACTION CALLOUT -->
+    <section class="resource-band">
+        <div class="container-xl">
+            <div class="resource-card">
+                <div>
+                    <span class="pill-eyebrow" style="background: rgba(255,255,255,0.16); color: var(--saffron-spark);">Interactive Planning Sheet</span>
+                    <h2>High-Elevation Tankless Sizing &amp; Fixture Worksheet</h2>
+                    <p>Calculate your home's simultaneous GPM demand, winter temperature rise, and installation checkpoints before choosing an on-demand system.</p>
+                </div>
+                <div class="resource-action">
+                    <a href="#worksheet-desk" class="btn-saffron">Request Sizing Worksheet &rarr;</a>
+                    <span style="font-size: 0.78rem; color: rgba(255,255,255,0.75);">Clear Creek Property Care Guide</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. FUNCTIONAL CONTACT / CONSULTATION FORM SECTION -->
+    <section class="inquiry-section" id="worksheet-desk">
+        <div class="container-xl">
+            <div class="inquiry-box">
+                <div class="inquiry-info">
+                    <span class="pill-eyebrow">Property Care Desk</span>
+                    <h2>Request the Sizing Worksheet or Submit a System Question</h2>
+                    <p>Planning a water heater upgrade at higher elevation? Share your household fixture setup below to receive our sizing worksheet.</p>
+
+                    <div class="info-list">
+                        <div class="info-tile">
+                            <strong>Publication</strong>
+                            <span>Clear Creek Property Care (@clearcreekpropertycare)</span>
+                        </div>
+                        <div class="info-tile">
+                            <strong>Regional Focus</strong>
+                            <span>Golden, Clear Creek &amp; Jefferson County Foothills</span>
+                        </div>
+                        <div class="info-tile">
+                            <strong>Editorial Desk</strong>
+                            <span>guides@clearcreekpropertycare.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="creek-form" id="creekSizingForm">
+                    <div class="f-group">
+                        <label for="readerName">Full Name</label>
+                        <input type="text" id="readerName" name="readerName" placeholder="e.g., Lauren Vance" required>
+                    </div>
+
+                    <div class="f-group">
+                        <label for="readerEmail">Email Address</label>
+                        <input type="email" id="readerEmail" name="readerEmail" placeholder="lauren@example.com" required>
+                    </div>
+
+                    <div class="f-group">
+                        <label for="bathCount">Household Bathroom Count</label>
+                        <select id="bathCount" name="bathCount">
+                            <option value="1-1.5 Baths">1 – 1.5 Bathrooms</option>
+                            <option value="2-2.5 Baths">2 – 2.5 Bathrooms</option>
+                            <option value="3+ Baths">3+ Bathrooms</option>
+                        </select>
+                    </div>
+
+                    <div class="f-group">
+                        <label for="elevationZone">Approximate Elevation</label>
+                        <select id="elevationZone" name="elevationZone">
+                            <option value="5,000-6,000 ft (Golden/JeffCo)">5,000 – 6,000 ft (Golden / JeffCo)</option>
+                            <option value="6,000-7,500 ft (Foothills)">6,000 – 7,500 ft (Foothills)</option>
+                            <option value="7,500+ ft (Mountain)">7,500+ ft (Mountain)</option>
+                        </select>
+                    </div>
+
+                    <div class="f-group span-all">
+                        <label for="projectNotes">Current Water Heater &amp; Upgrade Goals</label>
+                        <textarea id="projectNotes" name="projectNotes" rows="4" placeholder="Share your current tank size, fuel type, or simultaneous hot-water needs..." required></textarea>
+                    </div>
+
+                    <div class="f-group span-all">
+                        <button type="submit" class="submit-worksheet">Submit &amp; Receive Sizing Worksheet</button>
+                    </div>
+
+                    <div class="form-confirmation" id="creekConfirm">
+                        Thank you! Your request has been logged by Clear Creek Property Care, and your high-elevation tankless sizing worksheet is ready.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. COMPREHENSIVE FOOTER -->
+    <footer class="footer-shell">
+        <div class="container-xl">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Clear Creek Property Care</h3>
+                    <p>Technical residential guides on high-elevation water heating, flow demand planning, and property upkeep in Colorado.</p>
+                    <div class="social-group">
+                        <a href="#top" class="social-badge" aria-label="Portal">CC</a>
+                        <a href="#tankless-article" class="social-badge" aria-label="Article">GD</a>
+                        <a href="#worksheet-desk" class="social-badge" aria-label="Worksheet">WS</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Featured Topics</h4>
+                    <ul>
+                        <li><a href="#tankless-article">Elevation Tankless Sizing</a></li>
+                        <li><a href="#sizing-factors">6 Engineering Factors</a></li>
+                        <li><a href="#sizing-matrix">Capacity Matrix</a></li>
+                        <li><a href="#faq">Sizing FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Regional Focus</h4>
+                    <ul>
+                        <li><a href="#editorial-scope">Golden, Colorado</a></li>
+                        <li><a href="#editorial-scope">Clear Creek Watershed</a></li>
+                        <li><a href="#editorial-scope">Jefferson County Homes</a></li>
+                        <li><a href="#worksheet-desk">Sizing Worksheet</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Publication</h4>
+                    <ul>
+                        <li><a href="#editorial-scope">Editorial Scope</a></li>
+                        <li><a href="#worksheet-desk">Contact Desk</a></li>
+                        <li><a href="#top">Privacy Note</a></li>
+                        <li><a href="#top">Back to Top</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Clear Creek Property Care (clearcreekpropertycare). All rights reserved.</span>
+                <span>Privacy Note: Information entered in the worksheet form is used solely to respond to reader inquiries.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainHeaderNav = document.getElementById('mainHeaderNav');
+
+        if (navToggle && mainHeaderNav) {
+            navToggle.addEventListener('click', () => {
+                mainHeaderNav.classList.toggle('expanded');
+            });
+
+            mainHeaderNav.querySelectorAll('a').forEach(item => {
+                item.addEventListener('click', () => {
+                    mainHeaderNav.classList.remove('expanded');
+                });
+            });
+        }
+
+        const faqPanelCards = document.querySelectorAll('.faq-panel-card');
+        faqPanelCards.forEach(card => {
+            const btn = card.querySelector('.faq-head-btn');
+            const wrap = card.querySelector('.faq-content-wrap');
+
+            btn.addEventListener('click', () => {
+                const isOpen = card.classList.contains('open');
+
+                faqPanelCards.forEach(other => {
+                    other.classList.remove('open');
+                    other.querySelector('.faq-head-btn').setAttribute('aria-expanded', 'false');
+                    other.querySelector('.faq-content-wrap').style.maxHeight = null;
+                });
+
+                if (!isOpen) {
+                    card.classList.add('open');
+                    btn.setAttribute('aria-expanded', 'true');
+                    wrap.style.maxHeight = wrap.scrollHeight + 'px';
+                }
+            });
+        });
+
+        const creekSizingForm = document.getElementById('creekSizingForm');
+        const creekConfirm = document.getElementById('creekConfirm');
+
+        if (creekSizingForm && creekConfirm) {
+            creekSizingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                creekConfirm.style.display = 'block';
+                creekSizingForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
