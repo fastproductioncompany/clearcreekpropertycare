@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipe Size Calculator (Free Online Tool) | Clear Creek Property Care</title>
+<meta name="description" content="Free pipe size calculator: enter flow in GPM and run length to find the smallest PEX or copper size, water velocity and friction pressure loss.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Cpath d='M8 40q8-10 16 0t16 0 16 0' stroke='%23c8f031' stroke-width='7' fill='none'/%3E%3Cpath d='M8 24q8-10 16 0t16 0 16 0' stroke='%23fffffc' stroke-width='5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f2ec; --ink:#111111; --gray:#66665e; --line:#111; --soft:#dcdbd1; --white:#fffffc;
+  --lime:#c8f031; --lime-d:#a3c91a; --rust:#e5481f; --paper:#fbfbf6;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.72;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--ink);text-decoration-color:var(--lime-d);text-decoration-thickness:3px;text-underline-offset:3px}
+a:hover{background:var(--lime);color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:400;font-family:var(--mono)}
+.skip:focus{left:8px;top:8px}
+.w{max-width:1240px;margin:0 auto;padding:0 32px}
+.progress{position:fixed;top:0;left:0;right:0;height:5px;z-index:300}
+.progress i{display:block;height:100%;width:0;background:var(--lime);border-right:2px solid var(--ink)}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap;font:500 .76rem var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:9px 0}
+.ticker div{display:inline-block;padding-left:100%;animation:tick 38s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none;padding-left:0}html{scroll-behavior:auto}}
+
+/* header */
+.head{background:var(--bg);border-bottom:4px solid var(--ink);position:relative;z-index:100}
+.head .w{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:16px}
+.brand{text-decoration:none;color:var(--ink);display:block}
+.brand:hover{background:none;color:var(--ink)}
+.brand b{display:block;font:400 clamp(2rem,4.2vw,3.2rem)/.95 var(--serif);letter-spacing:-.02em}
+.brand b i{font-style:italic;background:var(--lime);padding:0 .12em}
+.brand small{display:block;font:500 .7rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin-top:8px}
+.menu{display:flex;flex-wrap:wrap;gap:0;justify-content:flex-end}
+.menu a{font:500 .8rem var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:9px 13px;border:2px solid transparent;display:block;white-space:nowrap}
+.menu a span{color:var(--gray);margin-right:6px}
+.menu a:hover{background:var(--lime);border-color:var(--ink)}
+.menu a.active{background:var(--ink);color:var(--lime);border-color:var(--ink)}
+.menu a.active span{color:var(--lime)}
+.burger{display:none;font:600 .85rem var(--mono);text-transform:uppercase;background:var(--ink);color:var(--lime);border:0;padding:12px 16px;cursor:pointer}
+
+/* hero */
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:0;padding-top:0;padding-bottom:0}
+.hero-l{padding:64px 48px 64px 0;border-right:2px solid var(--ink)}
+.kick{font:500 .78rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gray);display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:12px;height:12px;background:var(--lime);border:2px solid var(--ink)}
+.hero h1{font:400 clamp(3rem,7vw,6rem)/.95 var(--serif);letter-spacing:-.03em;margin:22px 0 24px}
+.hero h1 em{font-style:italic;background:var(--lime);padding:0 .1em}
+.hero p.lead{font-size:1.15rem;max-width:30em;color:#2b2b27}
+.btns{display:flex;gap:0;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-block;font:600 .85rem var(--mono);text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:16px 24px;background:var(--ink);color:var(--lime);border:2px solid var(--ink);cursor:pointer}
+.btn:hover{background:var(--lime);color:var(--ink)}
+.btn.alt{background:transparent;color:var(--ink);margin-left:-2px}
+.btn.alt:hover{background:var(--lime)}
+.hero-r{padding:64px 0 64px 40px}
+.tool{border:2px solid var(--ink);background:var(--white);padding:24px;box-shadow:8px 8px 0 var(--ink)}
+.tool h2{font:400 1.9rem/1 var(--serif);letter-spacing:-.01em}
+.tool .s{font-size:.9rem;color:var(--gray);margin:6px 0 16px}
+.fld{margin-bottom:14px}
+.fld label{display:flex;justify-content:space-between;font:600 .74rem var(--mono);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+input[type=number],input[type=text],input[type=email],select,textarea{width:100%;font:500 1rem var(--sans);padding:12px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--lime);outline-offset:0;background:#fcfff0}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hres{border:2px solid var(--ink);padding:14px;background:var(--bg);margin-top:4px}
+.hres .cls{font:400 2rem/1 var(--serif)}
+.hres .bar{display:flex;height:14px;border:2px solid var(--ink);margin:10px 0}
+.hres .bar span{flex:1;border-right:2px solid var(--ink)}
+.hres .bar span:last-child{border-right:0}
+.hres .bar span.on{background:var(--lime)}
+.hres p{font-size:.88rem;line-height:1.5;color:#2b2b27}
+.hres code{font:500 .85rem var(--mono)}
+
+/* sections */
+.sec{padding:72px 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-top:4px solid var(--ink);padding-top:14px;margin-bottom:30px;flex-wrap:wrap}
+.shead h2{font:400 clamp(2.2rem,4.4vw,3.6rem)/1 var(--serif);letter-spacing:-.02em}
+.shead span{font:500 .78rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+.pg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);background:var(--white)}
+.pc{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.pc:nth-child(2n){border-right:0}
+.pc:nth-child(n+3){border-bottom:0}
+.pc:hover{background:var(--lime);color:var(--ink)}
+.pc .im{aspect-ratio:16/9;overflow:hidden;border-bottom:2px solid var(--ink);background:var(--ink)}
+.pc .im img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:.4s}
+.pc:hover .im img{filter:none;transform:scale(1.04)}
+.pc .tx{padding:22px 26px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc .no{font:500 .78rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
+.pc:hover .no{color:var(--ink)}
+.pc h3{font:400 clamp(1.7rem,2.6vw,2.3rem)/1.05 var(--serif);letter-spacing:-.015em}
+.pc p{font-size:.98rem;line-height:1.55;color:#34342f}
+.pc .go{margin-top:auto;font:600 .8rem var(--mono);text-transform:uppercase;letter-spacing:.1em;padding-top:10px}
+.lime{background:var(--lime);border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}
+.lime .w{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.lc{padding:38px 28px;border-left:2px solid var(--ink)}
+.lc:first-child{border-left:0;padding-left:0}
+.lc b{display:block;font:400 3.4rem/1 var(--serif)}
+.lc h3{font:700 1rem var(--sans);margin:6px 0 4px}
+.lc p{font-size:.95rem;line-height:1.5}
+.dark{background:var(--ink);color:#fff}
+.dark .w{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-top:54px;padding-bottom:54px}
+.dark h2{font:400 clamp(2rem,4vw,3rem)/1 var(--serif);max-width:15em}
+.dark p{color:#c9c9bf;max-width:34em;margin-top:8px}
+.dark .btn{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.dark .btn:hover{background:#fff;border-color:#fff}
+
+/* page head */
+.ph{border-bottom:4px solid var(--ink)}
+.ph .w{padding-top:56px;padding-bottom:40px}
+.crumb{font:500 .78rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gray)}
+.crumb a{color:var(--gray)}
+.ph h1{font:400 clamp(2.6rem,6vw,5.2rem)/.98 var(--serif);letter-spacing:-.03em;margin:16px 0 22px;max-width:15em}
+.ph p.sub{font-size:1.2rem;max-width:34em;color:#2b2b27}
+.meta{display:flex;flex-wrap:wrap;gap:0;border-top:2px solid var(--ink);margin-top:26px}
+.meta div{padding:12px 24px 12px 0;margin-right:24px;font:500 .78rem var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.meta div b{display:block;color:var(--gray);font-weight:500;font-size:.68rem}
+.strip img{width:100%;aspect-ratio:21/8;object-fit:cover;border-bottom:4px solid var(--ink);background:var(--ink)}
+
+/* article */
+.article{max-width:800px;margin:0 auto;padding:56px 32px 30px;counter-reset:h}
+.article .dc::first-letter{font:400 5.2rem/.8 var(--serif);float:left;padding:8px 12px 0 0;background:none}
+.article p{margin-bottom:1.15em}
+.article h2{counter-increment:h;font:400 2.3rem/1.08 var(--serif);letter-spacing:-.02em;margin:2em 0 .5em;padding-top:18px;border-top:2px solid var(--ink);scroll-margin-top:20px}
+.article h2::before{content:"0" counter(h);display:block;font:500 .78rem var(--mono);letter-spacing:.14em;color:var(--gray);margin-bottom:8px}
+.article h3{font:700 1.1rem var(--sans);margin:1.5em 0 .3em}
+.article ul,.article ol{margin:0 0 1.3em 1.3em}
+.article li{margin-bottom:.55em;padding-left:4px}
+.article ul li::marker{content:"\25A0  ";color:var(--ink);font-size:.8em}
+.article ol li::marker{font:600 .9rem var(--mono)}
+.lede{font:400 1.7rem/1.3 var(--serif);letter-spacing:-.01em;margin-bottom:1.1em!important}
+.bx{border:2px solid var(--ink);background:var(--lime);padding:20px 24px;margin:1.8em 0}
+.bx b.t{display:block;font:600 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.bx.k{background:var(--ink);color:#f3f2ec}
+.bx.k b.t{color:var(--lime)}
+.bx.k a{color:var(--lime)}
+.bx.w2{background:#ffe6dc;border-color:var(--rust)}
+.bx.w2 b.t{color:var(--rust)}
+.bx ul{margin-bottom:0}
+.tbs{overflow-x:auto;margin:1.5em 0}
+.tbl{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5;border:2px solid var(--ink);background:var(--white)}
+.tbl th{background:var(--ink);color:var(--lime);text-align:left;padding:11px 14px;font:600 .76rem var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.tbl td{padding:11px 14px;border-top:2px solid var(--soft);vertical-align:top}
+.tbl tr.ok td:last-child{background:var(--lime);font-weight:700}
+.tbl tr.no td:last-child{color:var(--rust);font-weight:700}
+.pull{font:400 2rem/1.2 var(--serif);border-left:8px solid var(--lime);padding:6px 0 6px 22px;margin:1.6em 0;letter-spacing:-.01em}
+.next{border-top:4px solid var(--ink);background:var(--white)}
+.next .w{padding-top:36px;padding-bottom:56px}
+.next h2{font:400 2rem var(--serif);margin-bottom:16px}
+.ng{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink)}
+.ng a{padding:20px 22px;text-decoration:none;border-left:2px solid var(--ink);font:400 1.4rem/1.15 var(--serif);display:block}
+.ng a:first-child{border-left:0}
+.ng a span{display:block;font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-bottom:8px}
+.ng a:hover span{color:var(--ink)}
+
+/* calculator */
+.cwrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:40px;padding:48px 0 20px;align-items:start}
+.panel{border:2px solid var(--ink);background:var(--white);padding:28px;box-shadow:8px 8px 0 var(--ink)}
+.panel h2{font:400 2rem/1 var(--serif);margin-bottom:6px}
+.panel .s{color:var(--gray);font-size:.95rem;margin-bottom:18px}
+.panel small{display:block;color:var(--gray);font-size:.82rem;line-height:1.4;margin-top:5px}
+.chips{display:flex;gap:0;margin-bottom:16px;flex-wrap:wrap}
+.chips button{font:600 .76rem var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:10px 14px;background:#fff;border:2px solid var(--ink);margin-right:-2px;cursor:pointer}
+.chips button:hover,.chips button.on{background:var(--lime)}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink)}
+.seg input{position:absolute;opacity:0}
+.seg label{display:block;margin:0;padding:12px;text-align:center;cursor:pointer;font:600 .8rem var(--mono);letter-spacing:.06em;text-transform:uppercase;background:#fff;border-right:2px solid var(--ink)}
+.seg label:last-of-type{border-right:0}
+.seg input:checked+label{background:var(--ink);color:var(--lime)}
+.seg input:focus-visible+label{outline:3px solid var(--lime);outline-offset:-5px}
+.answer{background:var(--ink);color:#fff;padding:28px;border:2px solid var(--ink)}
+.answer h2{font:500 .76rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+.big{font:400 clamp(3.4rem,7vw,5.4rem)/1 var(--serif);letter-spacing:-.03em;margin:10px 0 2px}
+.big small{font:400 1.4rem var(--serif);color:#cfcfc4}
+.answer p.d{color:#cfcfc4;font-size:.95rem;margin-bottom:16px}
+.kv{border-top:2px solid #444}
+.kv div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px solid #444;font:500 .85rem var(--mono);color:#cfcfc4}
+.kv b{color:#fff}
+.vbar{height:16px;border:2px solid #fff;margin:16px 0 4px;position:relative;background:#222}
+.vbar i{position:absolute;left:0;top:0;bottom:0;background:var(--lime);transition:width .4s}
+.vbar.hi i{background:var(--rust)}
+.vlab{display:flex;justify-content:space-between;font:500 .72rem var(--mono);color:#a9a99f}
+.note{margin-top:16px;padding:14px 16px;border:2px solid var(--lime);color:#fff;font-size:.93rem;line-height:1.5}
+.comp{padding:8px 0 20px}
+.comp h2{font:400 2rem var(--serif);margin-bottom:12px}
+.expl{max-width:780px;padding:20px 0 84px}
+.expl h2{font:400 2rem var(--serif);margin:1.5em 0 .4em}
+.expl p,.expl li{margin-bottom:.9em}
+.expl ul{margin-left:1.3em}
+
+/* about, contact */
+.cols{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;padding:56px 0;align-items:start}
+.prose h2{font:400 2rem var(--serif);margin:1.3em 0 .4em}
+.prose h2:first-child{margin-top:0}
+.prose p{margin-bottom:1.1em}
+.prose ul{margin:0 0 1.2em 1.3em}
+.prose li{margin-bottom:.5em}
+.fig img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--lime);filter:grayscale(1) contrast(1.05)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:var(--white);margin-bottom:84px}
+.rules div{padding:24px;border-left:2px solid var(--ink)}
+.rules div:first-child{border-left:0}
+.rules b{display:block;font:400 1.6rem/1.1 var(--serif);margin-bottom:6px}
+.err{font:600 .78rem var(--mono);color:var(--rust);min-height:1.1em;margin-top:5px}
+.sent{display:none;border:2px solid var(--ink);background:var(--lime);padding:26px;box-shadow:8px 8px 0 var(--ink)}
+.sent.show{display:block}
+.sent b{font:400 2rem var(--serif)}
+.det div{padding:14px 0;border-bottom:2px solid var(--soft)}
+.det b{display:block;font:600 .72rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+.tags{display:flex;flex-wrap:wrap;gap:0}
+.tags button{font:600 .76rem var(--mono);text-transform:uppercase;padding:10px 12px;border:2px solid var(--ink);background:#fff;margin:0 -2px -2px 0;cursor:pointer}
+.tags button.on{background:var(--ink);color:var(--lime)}
+
+footer{background:var(--ink);color:#bdbdb2;font-size:.95rem;line-height:1.6;border-top:4px solid var(--lime)}
+footer .w{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-top:50px;padding-bottom:30px}
+footer h4{font:400 1.5rem var(--serif);color:#fff;margin-bottom:10px}
+footer a{display:block;color:#bdbdb2;text-decoration:none;padding:3px 0}
+footer a:hover{background:none;color:var(--lime)}
+.legal{border-top:2px solid #333;padding:18px 32px;text-align:center;font:500 .74rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#85857b}
+
+@media (max-width:1080px){
+  .burger{display:block}
+  .head .w{flex-wrap:wrap;align-items:center}
+  .menu{display:none;width:100%;flex-direction:column;border-top:2px solid var(--ink);margin-top:8px}
+  .menu.open{display:flex}
+  .menu a{border-bottom:2px solid var(--soft)}
+}
+@media (max-width:900px){
+  body{font-size:16.5px}
+  .hero .w{grid-template-columns:1fr}
+  .hero-l{padding:44px 0;border-right:0}
+  .hero-r{padding:0 0 48px}
+  .pg{grid-template-columns:1fr}
+  .pc{border-right:0}
+  .pc:nth-child(n+3){border-bottom:2px solid var(--ink)}
+  .pc:last-child{border-bottom:0}
+  .lime .w{grid-template-columns:1fr}
+  .lc{border-left:0;border-top:2px solid var(--ink);padding-left:0}
+  .lc:first-child{border-top:0}
+  .cwrap,.cols{grid-template-columns:1fr}
+  .ng,.rules{grid-template-columns:1fr}
+  .ng a,.rules div{border-left:0;border-top:2px solid var(--ink)}
+  .ng a:first-child,.rules div:first-child{border-top:0}
+  footer .w{grid-template-columns:1fr}
+  .strip img{aspect-ratio:16/9}
+}
+@media (max-width:520px){.w,.article{padding-left:18px;padding-right:18px}.panel,.tool{padding:20px}.two{grid-template-columns:1fr}.btn.alt{margin-left:0;margin-top:-2px}.article .dc::first-letter{font-size:4rem}.meta div{margin-right:12px;padding-right:12px}}
+</style>
+</head>
+<body data-page="pipe-size-calculator">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<div class="ticker" aria-hidden="true"><div>PEX &middot; Copper &middot; Hard water &middot; Tankless descaling &middot; Water softeners &middot; Pipe sizing &middot; Colorado homes &middot; PEX &middot; Copper &middot; Hard water &middot; Tankless descaling &middot; Water softeners &middot; Pipe sizing &middot; Colorado homes &middot; PEX &middot; Copper &middot; Hard water &middot; Tankless descaling &middot; Water softeners &middot; Pipe sizing &middot; Colorado homes &middot; </div></div>
+<header class="head"><div class="w">
+<a class="brand" href="index.html" aria-label="Clear Creek Property Care home"><b>Clear Creek <i>Property</i> Care</b><small>Plain-English plumbing and water guides / Colorado</small></a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Main"><a href="index.html" data-nav="home"><span>01</span>Home</a><a href="pex-safe-for-drinking-water.html" data-nav="pex-safe-for-drinking-water"><span>02</span>PEX Safety</a><a href="how-water-softeners-work.html" data-nav="how-water-softeners-work"><span>03</span>Softeners</a><a href="how-long-copper-pipes-last.html" data-nav="how-long-copper-pipes-last"><span>04</span>Copper</a><a href="are-tankless-water-heaters-worth-it.html" data-nav="are-tankless-water-heaters-worth-it"><span>05</span>Tankless</a><a href="pipe-size-calculator.html" data-nav="pipe-size-calculator"><span>06</span>Calculator</a><a href="about.html" data-nav="about"><span>07</span>About</a><a href="contact.html" data-nav="contact"><span>08</span>Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="ph"><div class="w"><div class="crumb"><a href="index.html">Home</a> / Pipe Size Calculator</div><h1>Pipe Size Calculator</h1><p class="sub">Turn a flow rate into a pipe size. See the smallest PEX or copper diameter that keeps water velocity within limits, plus the pressure drop over your run.</p></div></section>
+<div class="w"><div class="cwrap">
+<div class="panel"><h2>Your numbers</h2><p class="s">Planning estimates for water supply lines. Always confirm with your plumber and local code.</p>
+<div class="fld"><label>Quick presets</label><div class="chips"><button type="button" data-q="3">One fixture 3 GPM</button><button type="button" data-q="8" class="on">Small home 8 GPM</button><button type="button" data-q="12">Large home 12 GPM</button></div></div>
+<div class="two"><div class="fld"><label for="q">Flow (GPM)</label><input type="number" id="q" value="8" min="0" step="0.5"></div><div class="fld"><label for="len">Run length (ft)</label><input type="number" id="len" value="60" min="0" step="5"></div></div>
+<div class="fld"><label>Pipe material</label><div class="seg"><input type="radio" name="mat" id="m1" value="pex" checked><label for="m1">PEX</label><input type="radio" name="mat" id="m2" value="cu"><label for="m2">Copper L</label></div></div>
+<div class="fld"><label for="vmax">Maximum velocity</label><select id="vmax"><option value="5">5 ft/s - quiet, hot water lines</option><option value="8" selected>8 ft/s - common limit for cold lines</option></select><small>Faster water is noisier and can wear fittings and copper over time.</small></div>
+</div>
+<div class="answer" aria-live="polite"><h2>Recommended size</h2><div class="big" id="size">-</div><p class="d" id="msg"></p>
+<div id="vbw" class="vbar"><i id="vb"></i></div><div class="vlab"><span>0 ft/s</span><span>velocity limit</span></div>
+<div class="kv"><div><span>Minimum inside diameter</span><b id="dmin"></b></div><div><span>Inside diameter of pick</span><b id="id"></b></div><div><span>Actual velocity</span><b id="v"></b></div><div><span>Friction pressure loss</span><b id="dp"></b></div></div></div>
+</div>
+<div class="comp"><h2>Every size at your flow</h2><div class="tbs"><table class="tbl"><thead><tr><th>Nominal</th><th>Inside dia. (in)</th><th>Velocity</th><th>Pressure loss</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="expl"><h2>How to use this calculator</h2>
+<ul><li>Enter the flow the pipe has to carry in gallons per minute, or tap a preset. A single fixture is roughly 2 to 4 GPM. A typical home&rsquo;s peak demand through the main supply is often in the 8 to 12 GPM range.</li>
+<li>Enter the length of the run, then pick PEX or copper and a velocity limit.</li>
+<li>Read the smallest size that stays at or under the limit, and compare the table below it.</li></ul>
+<h2>How the numbers are calculated</h2>
+<p>Velocity in feet per second equals 0.4085 times the flow in GPM divided by the square of the pipe&rsquo;s inside diameter in inches. To find the minimum diameter, the tool rearranges that formula for your velocity limit and picks the first standard size with a larger inside diameter. Pressure loss uses the Hazen-Williams equation with a roughness factor of 150, which is typical for smooth PEX and copper. Inside diameters are typical values for PEX tubing and Type L copper, and they vary a little by manufacturer.</p>
+<p>These are estimates for individual runs. Whole-house systems are sized from fixture units under your plumbing code, and fittings, elevation and pressure all change the real result. For related reading, see <a href="pex-safe-for-drinking-water.html">whether PEX is safe for drinking water</a>, <a href="how-long-copper-pipes-last.html">how long copper pipes last</a> and <a href="are-tankless-water-heaters-worth-it.html">whether a tankless heater is worth it</a>.</p></div></div>
+
+</main>
+<footer><div class="w">
+<div><h4>Clear Creek Property Care</h4><p>Guides on water quality, piping and water heating for Colorado homeowners. General information only; follow manufacturer instructions and local codes, and call a licensed professional when in doubt.</p></div>
+<div><h4>Guides</h4><a href="pex-safe-for-drinking-water.html">Is PEX safe to drink from?</a><a href="how-water-softeners-work.html">How water softeners work</a><a href="how-long-copper-pipes-last.html">How long copper lasts</a><a href="are-tankless-water-heaters-worth-it.html">Are tankless heaters worth it?</a></div>
+<div><h4>Site</h4><a href="pipe-size-calculator.html">Pipe size calculator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy &amp; disclaimer</a></div>
+</div><div class="legal">&copy; 2026 Clear Creek Property Care. All rights reserved.</div></footer>
+<script>
+(function(){
+  var posts={
+    'pex-safe-for-drinking-water':{t:'Is PEX Pipe Safe for Drinking Water? What Homeowners Should Know',c:'Water quality'},
+    'how-water-softeners-work':{t:'How Does a Water Softener Work?',c:'Hard water'},
+    'how-long-copper-pipes-last':{t:'How Long Do Copper Pipes Last?',c:'Pipe materials'},
+    'are-tankless-water-heaters-worth-it':{t:'Are Tankless Water Heaters Worth It?',c:'Water heating'}
+  };
+  function $(i){return document.getElementById(i)}
+  var page=document.body.getAttribute('data-page');
+  document.querySelectorAll('[data-nav]').forEach(function(a){if(a.getAttribute('data-nav')===page)a.classList.add('active')});
+  var bt=$('burger'),mn=$('menu');
+  bt.addEventListener('click',function(){var o=mn.classList.toggle('open');bt.setAttribute('aria-expanded',o)});
+  var bar=$('bar');
+  function prog(){var d=document.documentElement,m=d.scrollHeight-innerHeight;bar.style.width=(m>0?Math.min(100,scrollY/m*100):0)+'%'}
+  addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+
+  document.querySelectorAll('[data-next]').forEach(function(b){
+    var cur=b.getAttribute('data-next'),h='<h2>Read next</h2><div class="ng">';
+    Object.keys(posts).filter(function(k){return k!==cur}).forEach(function(k){h+='<a href="'+k+'.html"><span>'+posts[k].c+'</span>'+posts[k].t+'</a>'});
+    b.innerHTML=h+'</div>';
+  });
+
+  // hardness converter
+  if($('hv')){
+    function hard(){
+      var v=parseFloat($('hv').value),u=$('hu').value;
+      if(!isFinite(v)||v<0)v=0;
+      var gpg=u==='gpg'?v:v/17.1,mgl=u==='gpg'?v*17.1:v;
+      $('h1').textContent=gpg.toFixed(1)+' gpg';$('h2').textContent=Math.round(mgl)+' mg/L';
+      var lvl=mgl<=60?0:mgl<=120?1:mgl<=180?2:3,names=['Soft','Moderately hard','Hard','Very hard'];
+      var adv=['Little scale buildup expected. A softener is usually not needed.','Some scale on fixtures and in heaters over time. Periodic flushing and descaling help.','Expect scale on fixtures and in water heaters. A softener and regular descaling are worth considering.','Heavy scale. Equipment lasts longer with softening and regular descaling.'];
+      $('hc').textContent=names[lvl];$('ha').textContent=adv[lvl];
+      document.querySelectorAll('#hb span').forEach(function(s,i){s.classList.toggle('on',i<=lvl)});
+    }
+    ['hv','hu'].forEach(function(id){$(id).addEventListener('input',hard);$(id).addEventListener('change',hard)});hard();
+  }
+
+  // pipe size calculator
+  if($('q')){
+    var mats={
+      pex:{n:'PEX',s:[['1/2"',0.475],['3/4"',0.671],['1"',0.862],['1-1/4"',1.054],['1-1/2"',1.243],['2"',1.629]]},
+      cu:{n:'Copper type L',s:[['1/2"',0.545],['3/4"',0.785],['1"',1.025],['1-1/4"',1.265],['1-1/2"',1.505],['2"',1.985]]}
+    };
+    function fl(q,d){return 4.52*Math.pow(q,1.85)/(Math.pow(150,1.85)*Math.pow(d,4.87))}
+    function calc(){
+      var q=Math.max(0,parseFloat($('q').value)||0),len=Math.max(0,parseFloat($('len').value)||0);
+      var mat=document.querySelector('input[name=mat]:checked').value,vmax=parseFloat($('vmax').value);
+      var m=mats[mat],dmin=Math.sqrt(0.4085*q/vmax),pick=null;
+      for(var i=0;i<m.s.length;i++){if(m.s[i][1]>=dmin){pick=m.s[i];break}}
+      var rows='';
+      m.s.forEach(function(s){var v=q>0?0.4085*q/(s[1]*s[1]):0,ok=v<=vmax;
+        rows+='<tr class="'+(ok?'ok':'no')+'"><td>'+s[0]+'</td><td>'+s[1].toFixed(3)+'</td><td>'+v.toFixed(1)+' ft/s</td><td>'+(fl(q,s[1])*len/100).toFixed(1)+' psi</td><td>'+(ok?'Within limit':'Too fast')+'</td></tr>'});
+      $('rows').innerHTML=rows;
+      $('dmin').textContent=dmin.toFixed(3)+' in';
+      if(!q){$('size').innerHTML='-';$('msg').textContent='Enter a flow rate to see a recommended size.';$('v').textContent='-';$('dp').textContent='-';$('id').textContent='-';$('vb').style.width='0%';return}
+      if(!pick){$('size').innerHTML='Over 2<small>"</small>';$('msg').textContent='This flow is larger than the sizes shown. Larger service lines and mains are designed by a plumber using fixture-unit tables.';$('v').textContent='-';$('dp').textContent='-';$('id').textContent='-';$('vb').style.width='100%';return}
+      var v=0.4085*q/(pick[1]*pick[1]),dp=fl(q,pick[1])*len/100;
+      $('size').innerHTML=pick[0].replace('"','')+'<small>" '+m.n+'</small>';
+      $('v').textContent=v.toFixed(1)+' ft/s';$('dp').textContent=dp.toFixed(1)+' psi over '+len+' ft';$('id').textContent=pick[1].toFixed(3)+' in';
+      var pct=Math.min(100,v/vmax*100);$('vb').style.width=pct+'%';$('vbw').className='vbar'+(pct>90?' hi':'');
+      var t='Smallest listed size that keeps water at or under '+vmax+' ft/s.';
+      if(dp>5)t+=' Pressure drop on this run is noticeable. Consider going up one size or shortening the run.';
+      else if(pct>85)t+=' You are close to the limit, so a size larger gives a quieter system with less friction loss.';
+      $('msg').textContent=t;
+    }
+    document.querySelectorAll('.panel input,.panel select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc)});
+    document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.chips button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');$('q').value=b.getAttribute('data-q');calc()})});
+    $('q').addEventListener('input',function(){document.querySelectorAll('.chips button').forEach(function(x){x.classList.remove('on')})});
+    calc();
+  }
+
+  // contact
+  if($('cf')){
+    var topic='Question about a guide';
+    document.querySelectorAll('.tags button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.tags button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');topic=b.textContent})});
+    var m=$('msg');m.addEventListener('input',function(){$('cnt').textContent=m.value.length+' / 800'});
+    $('cf').addEventListener('submit',function(e){
+      e.preventDefault();var n=$('nm').value.trim(),em=$('em').value.trim(),t=m.value.trim(),ok=true;
+      if(n.length<2){$('e1').textContent='Please enter your name.';ok=false}else $('e1').textContent='';
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){$('e2').textContent='Please enter a valid email address.';ok=false}else $('e2').textContent='';
+      if(t.length<15){$('e3').textContent='Please write at least 15 characters.';ok=false}else $('e3').textContent='';
+      if(!ok)return;
+      $('who').textContent=n.split(' ')[0];$('tp').textContent=topic.toLowerCase();
+      $('cf').style.display='none';$('sent').classList.add('show');
+    });
+  }
+})();
+</script>
+</body>
+</html>
